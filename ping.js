@@ -5,7 +5,6 @@ const app=express()
 app.use(cors())
 setInterval(()=>{
      fetch('https://server.vivekss.in/ping')
-    .then(data=>data.json())
 },120000)
 app.get("/ping",(req,res)=>{
     res.status(200).end();
